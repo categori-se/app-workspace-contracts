@@ -6,7 +6,7 @@ This shared module is licensed under Apache-2.0; see LICENSE and NOTICE. Its app
 
 It defines the following boundaries:
 
-- collaboration: workspaces, clients, teams, projects, notebooks, explicit grants, inheritance, expiry, revocation, deny overrides, and explainable access decisions;
+- collaboration: workspaces, clients, teams, projects, engagements, notebooks, explicit grants, inheritance, expiry, revocation, deny overrides, and explainable access decisions;
 - repository: self-owned logical repositories, external source references, capture modes, immutable artifact references, checksums, and provenance-safe adapter descriptors.
 - demo: immutable seeds, verified UTC visitor partitions, server-authoritative quotas, disposable overlays, no uploads, and a reviewed MassGIS-only public data boundary;
 - source manifest: exact MassGIS attribution, official URLs, rights/technical review, limitations, versions or snapshot digests, and an explicit runtime-egress allowlist;
@@ -19,6 +19,16 @@ It defines the following boundaries:
 - releases: pinned input editions, exact output manifests, separately reviewed public projections and append-only availability events.
 - collections: authorized metadata exchange with qualified Collection identity, descriptive owner principal, explicit contexts, audience intent and ordered independently governed target references.
 - documents: exact immutable document versions with full-object or fixed-part SHA256 integrity and bounded complete-byte verification.
+
+## Restricted engagement resources (alpha.11)
+
+The additive `engagement` resource type requires an explicit project and owner,
+restricted inheritance and disabled public links. Project/account relationships
+alone confer no engagement authority. JavaScript, Python and the portable
+conformance corpus retain the same exact-resource grant behavior. Professional
+responsibility, authenticated invitation acceptance, source authorization and
+persistence remain application-adapter responsibilities; the contract enum does
+not supply them.
 
 ## Notebook authorship and ownership (alpha.9)
 
